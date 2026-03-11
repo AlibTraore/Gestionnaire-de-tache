@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* La police d'écriture a été ajoutée dans l'HTML */
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f7f6;
+    /* Une couleur de fond plus douce au lieu d'un rouge agressif (#da2121) */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #333;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    /* Limite la largeur pour une meilleure lisibilité */
+}
+
+.board {
+    border-radius: 12px;
+    /* Un radius au lieu d'un pourcentage pour avoir des coins arrondis doux */
+    padding: 30px;
+    /* Un padding uniforme */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    background-color: white;
+    /* Un gris clair/blanc donne un aspect propre */
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #e63946;
+    /* Une touche de couleur rouge, plus élégante */
+}
+
+.tache-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    /* Espacement régulier entre les éléments */
+}
+
+.tache-form {
+    display: ;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.input-group label {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+.input-group input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    transition: border 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #e63946;
+    outline: none;
+}
+
+#add-btn {
+    padding: 12px;
+    background-color: #e63946;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+}
+
+#add-btn:hover {
+    background-color: #d62828;
+}
+
+.liste {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #d23f3f;
+    /* Une ligne de séparation esthétique */
+}
+
+.empty-msg {
+    text-align: center;
+    color: #888;
+    font-style: italic;
+    font-size: 14px;
+}
+
+#resultats .table {
+    margin-top: 20px;
+    width: 100%;
+}
+
+.table table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.table tr td {
+    padding: 8px 12px;
+    color: #333;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+.table tr:first-child td {
+    font-weight: 600;
+    color: #e63946;
+    border-bottom: 2px solid #e63946;
+}

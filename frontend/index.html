@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <!-- Importation d'une police plus jolie (Google Fonts) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="board">
+            <h2>GESTIONNAIRE DE TÂCHES</h2>
+
+            <div class="tache-form">
+                <div class="input-group">
+                    <label for="nom">Nom de la tâche</label>
+                    <input type="text" id="nom" placeholder="Ex: Faire les courses">
+                </div>
+
+                <div class="input-group">
+                    <label for="desc">Description</label>
+                    <input type="text" id="desc" placeholder="Ex: Acheter du lait et du pain">
+                </div>
+                <div class="envoyer"></div>
+
+                <button type="submit" id="add-btn">Ajouter</button>
+            </div>
+
+            <div class="liste" id="resultats">
+                <p class="empty-msg">Vos tâches s'afficheront ici...
+                </p>
+                <div class="table">
+                    <table>
+                        <h3>TACHE ENREGISTRER </h3>
+                        <tr>
+                            <td>identifiant</td>
+                            <td>Tache</td>
+                            <td>Descrition</td>
+                        </tr>
+                    </table>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+
+</html>

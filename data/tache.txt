@@ -1,0 +1,11 @@
+CREATE DATABASE todo-List ;
+
+CREATE TABLE IF NOT EXIST tache(
+	id INTEGER PRIMARY KEY AUTOINCREMENT,
+	nom_tache TEXT NUL,
+	description TEXT NUL,
+
+)
+
+INSERT INTO tache (name,descrition) VALUES (?,?),('devoir','description')
+SELECT name,description FROM tache

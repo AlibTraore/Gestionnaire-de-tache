@@ -1,0 +1,44 @@
+CREATE DATABASE todo-List ;
+
+CREATE TABLE IF NOT EXIST tache(
+	id INTEGER PRIMARY KEY AUTOINCREMENT,
+	nom_tache TEXT NUL,
+	description TEXT NUL,
+
+)
+
+INSERT INTO tache (name,descrition) VALUES (?,?),('devoir','description')
+SELECT name,description FROM tachedef connectionDB():
+    conn=sqlite3.connect('tache.db')
+    conn.row_factory = sqlite3.Row
+    cursor=conn.cursor
+    
+
+
+
+@app.route('/')
+def acceuil():
+    print("ca commence bien")
+    return "Bonjour!"
+
+@app.route('/api',request=['GET'])
+def recupererTache():
+    conn=sqlite3.connect('tache.db')
+    conn.row_factory = sqlite3.Row
+    cursor=conn.cursor
+    taches = cursor.execute('SELECT * FROM tasks ORDER BY created_at DESC').fetchall()
+    conn.close()
+
+    dict_taches= [dict(element) for element in taches]
+    return jsonify (dict_taches)
+
+
+@app.route('/api',request = ['POST'])
+def afficherTache():
+    tache = request.fo
+    conn=sqlite3.connect('tache.db')
+    conn.row_factory = sqlite3.Row
+    cursor=conn.cursor
+    taches = cursor.execute("INSERT INTO tache (name_tache, description),(?,?)",(tache,desc))
+    conn.commit()
+    conn.close()
